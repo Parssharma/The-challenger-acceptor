@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0283-move-zeroes) |
 | [0457-circular-array-loop](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0457-circular-array-loop) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Parssharma/The-challenger-acceptor/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1470-shuffle-the-array](https://github.com/Parssharma/The-challenger-acceptor/tree/master/1470-shuffle-the-array) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0148-sort-list) |
+| [0283-move-zeroes](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0344-reverse-string) |
 | [0457-circular-array-loop](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0457-circular-array-loop) |
 | [0541-reverse-string-ii](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0541-reverse-string-ii) |
