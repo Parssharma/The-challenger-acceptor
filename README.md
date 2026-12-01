@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0016-3sum-closest) |
 | [0046-permutations](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0047-permutations-ii) |
 | [0066-plus-one](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0088-merge-sorted-array) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0016-3sum-closest) |
+| [0047-permutations-ii](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0169-majority-element) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0301-remove-invalid-parentheses) |
 ## Bit Manipulation
