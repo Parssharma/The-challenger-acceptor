@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0031-next-permutation) |
 | [0046-permutations](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0047-permutations-ii) |
 | [0066-plus-one](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0066-plus-one) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0031-next-permutation) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0125-valid-palindrome) |
