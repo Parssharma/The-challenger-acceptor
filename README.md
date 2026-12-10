@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0662-maximum-width-of-binary-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Parssharma/The-challenger-acceptor/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Parssharma/The-challenger-acceptor/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0145-binary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0856-score-of-parentheses) |
+| [0897-increasing-order-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0897-increasing-order-search-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Parssharma/The-challenger-acceptor/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Parssharma/The-challenger-acceptor/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Parssharma/The-challenger-acceptor/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Parssharma/The-challenger-acceptor/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Parssharma/The-challenger-acceptor/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Breadth-First Search
@@ -421,4 +425,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Parssharma/The-challenger-acceptor/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
